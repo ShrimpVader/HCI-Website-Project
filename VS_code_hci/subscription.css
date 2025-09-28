@@ -1,0 +1,354 @@
+body {
+    margin: 0;
+}   
+
+
+.programs-contain {
+    position: relative; 
+    padding: 5px;
+    height: 700px;
+    z-index: 1;
+    padding-left: 20px;
+    padding-right: 15px;
+  }
+  
+.programs-contain::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('cyan.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+  }
+
+.paket{
+    display: flex;
+}
+
+.paket-kiri{
+    margin-right: 20px;
+}
+
+.paket-kanan{
+    margin-left: 5px;
+}
+
+.head-title{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    letter-spacing: 10px;
+}
+
+
+.whitebox{
+    position: relative; 
+    padding: 5px;
+    margin: 0 auto;
+    background-color: white;
+    height: 130px;
+    z-index: 1;
+    padding: 1px;
+    margin-top: 30px;
+    width: 720px
+  }
+  
+.whitebox::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('white.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+  }
+  
+  .subhead{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+  }
+  .head-content{
+    display: flex;
+    justify-content: center;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+  }
+  
+  .head-content p {
+    text-align: center;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1;
+    margin-right: 35px;
+    margin-left: 50px;
+  }
+  
+  .price{
+    display: flex;
+    justify-content: center;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-size: 15px;
+  }
+  
+  @media only screen and (max-width: 768px) {
+    body {
+      margin: 0;
+  }   
+  
+  
+  .programs-contain {
+      position: relative; 
+      padding: 5px;
+      height: 700px;
+      z-index: 1;
+      padding-left: 20px;
+      padding-right: 15px;
+    }
+    
+  .programs-contain::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('cyan.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      z-index: -1;
+    }
+  
+  .paket{
+      display: flex;
+  }
+  
+  .paket-kiri{
+      margin-right: 20px;
+  }
+  
+  .paket-kanan{
+      margin-left: 5px;
+  }
+  
+  .head-title{
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 50px;
+      letter-spacing: 10px;
+  }
+  
+  
+  .whitebox{
+      position: relative; 
+      padding: 5px;
+      margin: 0 auto;
+      background-color: white;
+      height: 100px;
+      z-index: 1;
+      padding: 1px;
+      margin-top: 30px;
+      padding-left: 20px;
+      width: 330px
+    }
+    
+  .whitebox::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('white.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      z-index: -1;
+    }
+    
+    .subhead{
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 10px;
+    }
+    .head-content{
+      display: flex;
+      justify-content: center;
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 10px;
+    }
+    
+    .head-content p {
+      text-align: center;
+      font-weight: 400;
+      font-size: 10px;
+      margin: 0;
+      line-height: 1;
+      margin-right: 35px;
+      margin-left: 2px;
+    }
+    
+    .price{
+      display: flex;
+      justify-content: center;
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-size: 10px;
+    }
+
+  }
+
+  @media only screen and (max-width: 426px) {
+    body {
+      margin: 0;
+  }   
+  
+  
+  .programs-contain {
+      position: relative; 
+      padding: 5px;
+      height: 700px;
+      z-index: 1;
+      padding-left: 20px;
+      padding-right: 15px;
+    }
+    
+  .programs-contain::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('cyan.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      z-index: -1;
+    }
+  
+  .paket{
+      display: flex;
+  }
+  
+  .paket-kiri{
+      margin-right: 10px;
+  }
+  
+  .paket-kanan{
+      margin-left: 5px;
+  }
+  
+  .head-title{
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 50px;
+      letter-spacing: 10px;
+  }
+  
+  
+  .whitebox{
+      position: relative; 
+      padding: 5px;
+      margin: 0 auto;
+      background-color: white;
+      height: 100px;
+      z-index: 1;
+      padding: 1px;
+      margin-top: 30px;
+      padding-left: 20px;
+      width: 170px
+    }
+    
+  .whitebox::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('white.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      z-index: -1;
+    }
+    
+    .subhead{
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 10px;
+    }
+    .head-content{
+      display: flex;
+      justify-content: center;
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-size: 10px;
+    }
+    
+    .head-content p {
+      text-align: center;
+      font-weight: 400;
+      font-size: 8px;
+      margin: 0;
+      line-height: 1;
+      margin-right: 10px;
+    }
+    
+    .price{
+      display: flex;
+      justify-content: center;
+      color: black;
+      text-align: center;
+      font-family: "Graduate", serif;
+      font-weight: 400;
+      font-size: 10px;
+    }
+
+  }

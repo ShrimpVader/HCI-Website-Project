@@ -1,0 +1,332 @@
+header {
+    background-color: #14c7ff;
+    color: white;
+    text-align: center;
+    padding : 0.5px;
+    height: 202.63px;
+  }
+
+.title{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;    
+    letter-spacing: 24px;
+}
+
+.title_motto{
+    font-family: "Grand Hotel", cursive;
+    font-weight: 400;
+    color: black;
+    font-style: normal;
+    font-size: 40px;
+    text-align: center;
+}
+
+.nav-links{
+    padding-top: 60px;
+    background-color: #b1ecff;
+    color: white;
+    height: 100px;
+    margin: 0;
+}
+
+.home-button{
+    margin-left: 130px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.register-button{
+    margin-left: 130px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.subscription-button{
+    margin-left: 130px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.testimony-button{
+    margin-left: 130px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.learn-button{
+    margin-left: 130px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    width: 1280px;
+    height: 1px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-logo{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    letter-spacing: 24px;
+
+}
+
+@media only screen and (max-width: 768px) {
+header {
+    background-color: #14c7ff;
+    color: white;
+    text-align: center;
+    padding : 0.5px;
+    height: 150.63px;
+}
+
+.title{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 18px;
+}
+
+.title_motto{
+    font-family: "Grand Hotel", cursive;
+    font-weight: 400;
+    color: black;
+    font-style: normal;
+    font-size: 25px;
+    text-align: center;
+}
+
+.nav-links{
+    padding-top: 30px;
+    background-color: #b1ecff;
+    color: white;
+    height: 60px;
+    margin: 0;
+}
+
+.home-button{
+    margin-left: 70px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.register-button{
+    margin-left: 70px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.subscription-button{
+    margin-left: 70px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.testimony-button{
+    margin-left: 70px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.learn-button{
+    margin-left: 70px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    width: 642px;
+    height: 1px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-logo{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    letter-spacing: 24px;
+
+}
+}
+
+@media only screen and (max-width: 426px) {
+    header {
+        background-color: #14c7ff;
+        color: white;
+        text-align: center;
+        padding : 0.5px;
+        height: 150.63px;
+    }
+    
+    .title{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 15px;
+        letter-spacing: 18px;
+    }
+    
+    .title_motto{
+        font-family: "Grand Hotel", cursive;
+        font-weight: 400;
+        color: black;
+        font-style: normal;
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .nav-links{
+        padding-top: 15px;
+        padding-left: 18px;
+        padding-right: 18px;
+        background-color: #b1ecff;
+        color: white;
+        height: 60px;
+        margin: 0;
+    }
+    
+    .home-button{
+        margin-left: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+    }
+    
+    .register-button{
+        margin-left: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+    }
+    
+    .subscription-button{
+        margin-left: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+    }
+    
+    .testimony-button{
+        margin-left: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+    }
+    
+    .learn-button{
+        margin-left: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+    }
+    
+    .footer{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: black;
+        margin-top: 0;
+        margin-bottom: 50px;
+        width: 400px;
+        height: 1px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .footer-logo{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 30px;
+        letter-spacing: 24px;
+    
+    }
+    }

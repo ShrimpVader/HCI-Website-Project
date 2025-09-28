@@ -1,0 +1,296 @@
+body {
+    margin: 0;
+}
+
+.learn-container {
+    position: relative; 
+    padding: 5px;
+    height: 1400px;
+    z-index: 1;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+  
+.learn-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('green.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    z-index: -1;
+  }
+
+.learn-title{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    letter-spacing: 10px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+}
+
+.container2{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.whitebox{
+    background-color: white;
+    width: 800px;
+    height: 500px;
+    margin-right: 50px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-subject{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+}
+
+.video{
+    height: 300px;
+    margin-bottom: auto;
+}
+
+.info-container{
+    display: flex;
+    align-items: center;
+}
+
+.teacher{
+    margin-right: 40px;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+
+.objectives{
+    line-height: 0;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+
+@media only screen and (max-width: 768px) {
+    body {
+        margin: 0;
+    }
+    
+    .learn-container {
+        position: relative; 
+        padding: 5px;
+        height: 1000px;
+        z-index: 1;
+        padding-left: 50px;
+        padding-right: px;
+      }
+      
+    .learn-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('green.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(5px);
+        z-index: -1;
+      }
+    
+    .learn-title{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 50px;
+        letter-spacing: 10px;
+    }
+    
+    .container{
+        display: flex;
+        align-items: center;
+    }
+    
+    .container2{
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+    
+    .whitebox{
+        background-color: white;
+        height: 300px;
+        margin-right: 50px;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .title-subject{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 30px;
+    }
+    
+    .video{
+        height: 120px;
+        margin-bottom: 10px;
+    }
+    
+    .info-container{   
+        display: flex;
+        align-items: center;
+    }
+    
+    .teacher{
+        margin-right: 10px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 10px;
+    }
+    
+    .objectives{
+        line-height: 0;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 7px;
+    }
+}
+
+@media only screen and (max-width: 426px) {
+    body {
+        margin: 0;
+    }
+    
+    .learn-container {
+        position: relative; 
+        height: 600px;
+        z-index: 1;
+        margin-left: -25px;
+      }
+      
+    .learn-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('green.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(5px);
+        z-index: -1;
+      }
+    
+    .learn-title{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+        letter-spacing: 10px;
+    }
+    
+    .container{
+        display: flex;
+        align-items: center;
+    }
+    
+    .container2{
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+    
+    .whitebox{
+        background-color: white;
+        height: 200px;
+        margin-right: 10px;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .title-subject{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 15px;
+    }
+    
+    .video{
+        height: 100px;
+        margin-bottom:px;
+    }
+    
+    .info-container{   
+        display: flex;
+        align-items: center;
+    }
+    
+    .teacher{
+        margin-right: 5px;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 6px;
+    }
+    
+    .objectives{
+        line-height: 0;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 5px;
+    }
+}

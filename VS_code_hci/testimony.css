@@ -1,0 +1,222 @@
+body {
+    margin: 0;
+}
+.container {
+    position: relative;
+    height: 1800px;
+    padding: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    overflow: hidden;
+}
+
+.container:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(purp5.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: blur(10px);
+    z-index: -1;
+}
+.head-title{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 64px;
+    margin-bottom: 100px;
+}
+
+.content-container {
+    display: flex;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.photo {
+    border-radius: 197.5px;
+    margin-left: 150px;
+    width: 288px;
+    height: 288px;
+}
+
+.test-container {
+    margin-left: 250px;
+    position: relative;
+}
+
+.name {
+    color: black;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 32px;
+    text-align: left;
+}
+
+.opinion {
+    color: black;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+}
+
+@media only screen and (max-width: 768px) {
+    body {
+        margin: 0;
+    }
+    .container {
+        position: relative;
+        height: 1200px;
+        padding: 50px;
+        padding-left: 100px;
+        padding-right: 100px;
+        overflow: hidden;
+    }
+    
+    .container:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url(purp5.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        filter: blur(10px);
+        z-index: -1;
+    }
+    .head-title{
+        margin: 0;
+        text-align: center;
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 32px;
+        margin-bottom: 100px;
+    }
+    
+    .content-container {
+        display: flex;
+        align-items: center;
+        margin-top: 100px;
+    }
+    
+    .photo {
+        border-radius: 197.5px;
+        margin-left: 75px;
+        width: 200px;
+        height: 200px;
+    }
+    
+    .test-container {
+        margin-left: 100px;
+        position: relative;
+    }
+    
+    .name {
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+        text-align: left;
+    }
+    
+    .opinion {
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+        text-align: left;
+    }
+
+}
+
+@media only screen and (max-width: 426px) {
+    body {
+        margin: 0;
+    }
+    .container {
+        position: relative;
+        height: 800px;
+        padding-left: 5px;
+        padding-right: 5px;
+        overflow: hidden;
+    }
+    
+    .container:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url(purp5.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        filter: blur(10px);
+        z-index: -1;
+    }
+    .head-title{
+        margin: 0;
+        text-align: center;
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 32px;
+        margin-bottom: 100px;
+    }
+    
+    .content-container {
+        display: flex;
+        align-items: center;
+        margin-top: 100px;
+    }
+    
+    .photo {
+        border-radius: 197.5px;
+        width: 120px;
+        height: 120px;
+    }
+    
+    .test-container {
+        margin-left: 20px;
+        position: relative;
+    }
+    
+    .name {
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 12px;
+        text-align: left;
+    }
+    
+    .opinion {
+        color: black;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 8px;
+        text-align: left;
+    }
+
+}

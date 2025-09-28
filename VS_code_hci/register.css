@@ -1,0 +1,414 @@
+body{
+    margin: 0;
+}
+
+.label{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+.register{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 48px;
+    letter-spacing: 12px;
+}
+
+.form-container {
+    position: relative; 
+    padding: 20px;
+    height: 650px;
+    z-index: 1;
+    padding-left: 150px;
+    padding-right: 150px;
+  }
+  
+.form-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('purp6.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px); 
+    z-index: -1;
+  }
+
+  .container-nameage{
+    display: flex;
+  }
+
+.container{
+    background-color: #c0e1ff;
+    padding-left: 100px;
+    padding-right: 50px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+  }
+
+.nameinput{
+    width: 320px;
+    height: 30px;
+    background-color: white;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.ageinput{
+    width: 50px;
+    height: 30px;
+    background-color: white;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    margin-left: 20px;
+}
+
+.input{
+    width: 400px;
+    height: 30px;
+    background-color: white;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.labelage{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.container-register-motto{
+    display: flex;
+}
+.container-motto{
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    margin-left: 150px;
+}
+
+.enjoy{
+    font-family: "Grand Hotel", cursive;
+    font-weight: 400;
+    color: black;
+    font-style: normal;
+    font-size: 40px;
+    text-align: center;
+}
+
+.join{
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 48px;
+}
+
+.submit{
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 48px;
+    border-radius: 30px;
+    border-width: 10px;
+}
+
+@media only screen and (max-width: 768px) {
+    body{
+        margin: 0;
+    }
+    
+    .label{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 10px;
+    }
+    
+    .register{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 24px;
+        letter-spacing: 12px;
+    }
+    
+    .form-container {
+        position: relative; 
+        padding: 20px;
+        height: 650px;
+        z-index: 1;
+        padding-left: 150px;
+        padding-right: 150px;
+      }
+      
+    .form-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('purp6.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(2px); 
+        z-index: -1;
+      }
+    
+      .container-nameage{
+        display: flex;
+      }
+    
+    .container{
+        background-color: #c0e1ff;
+        padding-left: 100px;
+        padding-right: 50px;
+        padding-top: 20px;
+        padding-bottom: 30px;
+      }
+    
+    .nameinput{
+        width: 120px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .ageinput{
+        width: 50px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+        margin-left: 20px;
+    }
+    
+    .input{
+        width: 200px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .labelage{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 15px;
+        margin-left: 20px;
+    }
+    
+    .container-motto{
+        text-align: center;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        margin-left:0px;
+    }
+    
+    .enjoy{
+        font-family: "Grand Hotel", cursive;
+        font-weight: 400;
+        color: black;
+        font-style: normal;
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .join{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+    }
+    
+    .submit{
+        background-color: white;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 24px;
+        border-radius: 30px;
+        border-width: 10px;
+    }
+    
+}
+
+@media only screen and (max-width: 426px) {
+    body{
+        margin: 0;
+    }
+    
+    .label{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 10px;
+    }
+    
+    .register{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 24px;
+        letter-spacing: 12px;
+    }
+    
+    .form-container {
+        position: relative; 
+        padding: 20px;
+        height: 650px;
+        z-index: 1;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      
+    .form-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('purp6.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(2px); 
+        z-index: -1;
+      }
+    
+      .container-nameage{
+        display: flex;
+      }
+    
+    .container{
+        background-color: #c0e1ff;
+        padding-left: 30px;
+        padding-right: 50px;
+        padding-top: 20px;
+        padding-bottom: 30px;
+      }
+    
+    .nameinput{
+        width: 120px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .ageinput{
+        width: 50px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+        margin-left: 20px;
+    }
+    
+    .input{
+        width: 200px;
+        height: 30px;
+        background-color: white;
+        border-radius: 15px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .labelage{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 15px;
+        margin-left: 20px;
+    }
+    
+    .container-register-motto{
+        margin-left: 50px;
+    }
+
+    .container-motto{
+        text-align: center;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        margin-left:0px;
+    }
+    
+    .enjoy{
+        font-family: "Grand Hotel", cursive;
+        font-weight: 400;
+        color: black;
+        font-style: normal;
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .join{
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+    }
+    
+    .submit{
+        background-color: white;
+        color: black;
+        text-align: center;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 24px;
+        border-radius: 30px;
+        border-width: 10px;
+    }
+    
+}

@@ -1,0 +1,597 @@
+body {
+    margin: 0;
+}
+
+.graduate-regular {
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+.intro {
+    position: relative; 
+    padding: 20px;
+    z-index: 1;
+  }
+  
+.intro::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('graphic-design-illustration-of-a-stack-of-encyclopedia-books-background-with-blank-area-free-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);
+    z-index: -1;
+  }
+
+.apajenius{
+    color: black;
+    text-align: left;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 36px;
+    margin: 0;
+    margin-left: 80px;
+    margin-bottom: 50px;
+    letter-spacing: 10px;
+}
+
+.gambar-belajar{
+  width: 577px;
+  height: 500px;
+  margin-left: 80px;
+}
+
+.intro-content{
+  display: flex ;
+}
+
+.jeniusadalah{
+  color: black;
+  text-align: left;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  margin-top: 40px;
+  margin-left: 50px;
+  text-align: center;
+}
+
+.programs {
+  position: relative; 
+  padding: 20px;
+  z-index: 1;
+}
+
+.programs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('back-to-school-concepts-with-books-pens-pencils-on-light-blue-background-used-in-back-to-school-poster-brochure-free-photo.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(2px); 
+  z-index: -1;
+}
+
+.bestsell{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  letter-spacing: 10px;
+  margin-bottom: 45px;
+}
+
+.whitebox{
+  margin: 0 auto;
+  background-color: white;
+  height: 160px;
+  width: 1240px;
+  margin-top: 30px;
+
+}
+
+.subhead{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+.head-content{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.head-content p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0;
+  line-height: 1;
+  margin-right: 35px;
+  margin-left: 50px;
+}
+
+.price{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.faq-container{
+  display: flex;
+}
+
+.faq{
+  background-color: #8cfff8;
+  height: 750px;
+
+}
+
+.orang-bingung{
+  height: 750px;
+
+}
+
+.faq-head{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 48px;
+}
+
+.qnacontainer{
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.faq-item {
+  margin-right: 50px;
+  margin-left: 25px;
+}
+
+.faq-item2 {
+  margin-right: 50px;
+  margin-left: 50px;
+}
+
+.questions {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.answer {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+}
+
+@media only screen and (max-width: 768px) {
+  .graduate-regular {
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+.intro {
+    position: flex; 
+    z-index: 1;
+    height: 600px;
+  }
+  
+.intro::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('graphic-design-illustration-of-a-stack-of-encyclopedia-books-background-with-blank-area-free-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);
+    z-index: -1;
+  }
+
+.apajenius{
+    color: black;
+    text-align: left;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 50px;
+}
+
+.gambar-belajar{
+  width: 400px;
+  height: 400px;
+  margin-left: -10px;
+}
+
+.intro-content{
+  display: flex ;
+}
+
+.jeniusadalah{
+  color: black;
+  text-align: left;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  margin-top: 40px;
+  margin-left: 50px;
+  text-align: center;
+}
+
+.programs {
+  position: relative; 
+  padding: 20px;
+  z-index: 1;
+}
+
+.programs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('back-to-school-concepts-with-books-pens-pencils-on-light-blue-background-used-in-back-to-school-poster-brochure-free-photo.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(2px); 
+  z-index: -1;
+}
+
+.bestsell{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  letter-spacing: 10px;
+  margin-bottom: 45px;
+}
+
+.whitebox{
+  margin: 0 auto;
+  background-color: white;
+  height: 160px;
+  width: 642px;
+  margin-top: 30px;
+  padding-bottom: 10px;
+}
+
+.subhead{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+.head-content{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.head-content p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0;
+  line-height: 1;
+  margin-right: 15px;
+  margin-left: 25px;
+}
+
+.price{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.faq-container{
+  display: flex;
+}
+
+.faq{
+  background-color: #8cfff8;
+  height: 600px;
+  width: 480px;
+}
+
+.orang-bingung{
+  height: 600px;
+  width: 288px;
+}
+
+.faq-head{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.qnacontainer{
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.faq-item {
+  margin-right: 50px;
+  margin-left: 25px;
+}
+
+.faq-item2 {
+  margin-right: 50px;
+  margin-left: 50px;
+}
+
+.questions {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+}
+
+.answer {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8px;
+}
+}
+
+@media only screen and (max-width: 426px) {
+
+  .graduate-regular {
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+.intro {
+    position: flex; 
+    z-index: 1;
+    height: 250px;
+  }
+  
+.intro::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('graphic-design-illustration-of-a-stack-of-encyclopedia-books-background-with-blank-area-free-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);
+    z-index: -1;
+  }
+
+.apajenius{
+    color: black;
+    text-align: left;
+    font-family: "Graduate", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+    margin: 0;
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+}
+
+.gambar-belajar{
+  width: 200px;
+  height: 200px;
+  margin-left: -10px;
+}
+
+.intro-content{
+  display: flex ;
+}
+
+.jeniusadalah{
+  color: black;
+  text-align: left;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+  margin-top: 20px;
+  margin-left: 50px;
+  text-align: center;
+}
+
+.programs {
+  position: relative; 
+  padding: 20px;
+  z-index: 1;
+}
+
+.programs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('back-to-school-concepts-with-books-pens-pencils-on-light-blue-background-used-in-back-to-school-poster-brochure-free-photo.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(2px); 
+  z-index: -1;
+}
+
+.bestsell{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  letter-spacing: 10px;
+  margin-bottom: 45px;
+}
+
+.whitebox{
+  margin: 0 auto;
+  background-color: white;
+  height: 100px;
+  width: 370px;
+  margin-top: 30px;
+  padding-bottom: 10px;
+}
+
+.subhead{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+}
+.head-content{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+}
+
+.head-content p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1;
+  margin-right: 15px;
+  margin-left: 15px;
+}
+
+.price{
+  display: flex;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.faq-container{
+  display: flex;
+}
+
+.faq{
+  background-color: #8cfff8;
+  height: 600px;
+  width: 425px;
+}
+
+.orang-bingung{
+  height: 800px;
+  width: 188px;
+  opacity: 0;
+}
+
+.faq-head{
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+}
+
+.qnacontainer{
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.faq-item {
+  margin-right: 25px;
+  margin-left: 25px;
+}
+
+.faq-item2 {
+  margin-right: 25px;
+  margin-left: 25px;
+}
+
+.questions {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+}
+
+.answer {
+  color: black;
+  text-align: center;
+  font-family: "Graduate", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8px;
+}
+}

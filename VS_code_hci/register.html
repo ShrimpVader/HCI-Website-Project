@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Grand+Hotel&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="register.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <header>
+        <div class = "title">
+            <h1>JENIUS ACADEMY</h1>
+        </div>
+        <div class = "title_motto">
+            <p>Fun Learning, Bright Futures</p>
+        </div> 
+    </header>
+    <div class="nav-links">
+        <a href="homepage.html" class="home-button">HOME</a>
+        <a href="register.html" class="register-button">REGISTER</a>
+        <a href="subscription.html" class="subscription-button">SUBSCRIPTION</a>
+        <a href="testimony.html" class="testimony-button">TESTIMONY</a>
+        <a href="learn.html" class="learn-button">LEARN</a>
+    </div>
+    <div class = "form-container">
+        <form action="" class = "container" onsubmit="return validate()">
+            <h1 class = "register">REGISTER</h1>
+        <div class = "container-register-motto">
+            <div class = container-register>
+                <div class = "container-nameage">
+                    <div>
+                        <label for="name" class = "label">Name<br></label>
+                        <input type="text" id="name" class = "nameinput">
+                    </div>
+                    <div>
+                        <label for="age" class = "labelage">Age<br></label>
+                        <input type="number" id="age" class = "ageinput">
+                    </div>
+                </div>
+                <div>
+                    <label for="email" class = "label">Email<br></label>
+                    <input type="email" id="email" class = "input">
+                </div>
+                <div>
+                    <label for="pw" class = "label">Password<br></label>
+                    <input type="password" id="pw" class = "input">
+                </div>
+                <div>
+                    <label for="cpw" class = "label">Confirm Password<br></label>
+                    <input type="password" id="cpw" class = "input">
+                </div>
+            </div>
+            <div class = "container-motto">
+                <p class = "enjoy">Enjoy your fun learning experience & See a brighter future</p>
+                <p class = "join">JOIN NOW !!</p>
+                <button type="submit" class="submit">SIGN UP</button>
+            </div>
+        </div>
+        </form>
+    </div>
+    <footer class = "footer">
+    </footer>
+    <h1 class = "footer-logo">JENIUS ACADEMY</h1>
+    <script src="register.js"></script>
+</body>
+</html>
+
